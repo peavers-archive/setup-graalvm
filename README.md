@@ -11,7 +11,7 @@ This action sets up GraalVM environment for using in GitHub Actions.
 ```yaml
 steps:
 - uses: actions/checkout@latest
-- uses: DeLaGuardo/setup-graalvm@latest
+- uses: DeLaGuardo/setup-graalvm@1.0
   with:
     graalvm-version: '***REDACTED-IP***' // GraalVM version, no pattern syntax available atm.
 - run: java -version
