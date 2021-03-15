@@ -11,7 +11,7 @@ jobs:
         with:
           graalvm: ***REDACTED-IP***
           java: java11
-          arch: aarch64
+          arch: amd64
 
       - name: Check java binary
         run: java -version
